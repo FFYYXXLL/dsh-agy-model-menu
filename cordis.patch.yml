@@ -1,0 +1,4 @@
+- insert:
+    - id: agy-model-menu-host
+      name: dsh-agy-model-menu
+      config: {}
